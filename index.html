@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fyrex Edits - The Premium Editing Experience</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=general-sans@200,300,400,500,600,700&f[]=cabinet-grotesk@800,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Advanced Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Liquid Trail Canvas -->
+    <canvas id="trail-canvas"></canvas>
+
+    <!-- Interactive Background -->
+    <canvas id="canvas-bg"></canvas>
+    <div class="ambient-blobs">
+        <div class="blob magenta"></div>
+        <div class="blob blue"></div>
+        <div class="blob cyan"></div>
+    </div>
+    <div class="cinematic-noise"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon-wrap magnetic" data-strength="25">
+                    <i data-lucide="scissors" class="logo-icon"></i>
+                </div>
+                <span>Fyrex Edits</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features" class="magnetic" data-strength="15">The Pack</a></li>
+                <li><a href="#showcase" class="magnetic" data-strength="15">Showcase</a></li>
+                <li><a href="#pricing" class="magnetic" data-strength="15">Pricing</a></li>
+            </ul>
+            <a href="#pricing" class="btn-primary magnetic" data-strength="30">
+                <span class="btn-text">Get the Pack</span> <i data-lucide="arrow-right"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge fade-up delay-1">
+                <span class="pulse-dot"></span> <span class="badge-text">V2.0 Ultimate Edition</span>
+            </div>
+            <h1 class="hero-title">
+                <div class="split-line">Unleash Your</div>
+                <br>
+                <div class="split-line gradient-text liquid-text">Editing Power</div>
+            </h1>
+            <p class="hero-subtitle fade-up delay-3">The god-tier collection of presets, VFX, and audio designed by industry professionals. Transform raw footage into cinematic masterpieces in seconds.</p>
+            <div class="hero-buttons fade-up delay-4">
+                <a href="#pricing" class="btn-glow magnetic" data-strength="40">
+                    <span class="glow-bg-animated"></span>
+                    <span class="btn-content">Purchase Now</span>
+                </a>
+                <a href="#showcase" class="btn-outline magnetic" data-strength="40">Watch Trailer <i data-lucide="play-circle"></i></a>
+            </div>
+        </div>
+        
+        <div class="hero-visual fade-up delay-3 tilt-container magnetic" data-strength="10">
+            <!-- 3D Hollow Glass Mockup -->
+            <div class="glass-timeline tilt-element">
+                <div class="hologram-shimmer"></div>
+                <div class="window-controls">
+                    <i></i><i></i><i></i>
+                </div>
+                <div class="timeline-visual">
+                    <div class="track">
+                        <div class="clip c-magenta"></div>
+                        <div class="clip c-blue"></div>
+                    </div>
+                    <div class="track">
+                        <div class="clip transition-fx"></div>
+                        <div class="clip c-purple"></div>
+                    </div>
+                    <div class="track audio">
+                        <div class="waveform-anim"></div>
+                    </div>
+                    <div class="playhead"></div>
+                </div>
+                <!-- Extra floating geometric shapes for maximum beauty -->
+                <div class="floating-ring ring-1"></div>
+                <div class="floating-ring ring-2"></div>
+                <div class="floating-cube cube-1"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-header fade-up">
+            <h2 class="split-line">Crafted for <span class="gradient-text">Perfection</span></h2>
+            <p>Every element is engineered to give your viewers goosebumps.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-card tilt-card fade-up">
+                <div class="spin-border"></div>
+                <div class="holo-glare"></div>
+                <div class="card-content">
+                    <div class="icon-wrap"><i data-lucide="palette"></i></div>
+                    <h3>Cinematic LUTs</h3>
+                    <p>Over 150+ color grades used in major music videos and commercials. One click magic.</p>
+                </div>
+            </div>
+            <div class="feature-card tilt-card fade-up delay-1">
+                <div class="spin-border"></div>
+                <div class="holo-glare"></div>
+                <div class="card-content">
+                    <div class="icon-wrap"><i data-lucide="zap"></i></div>
+                    <h3>Seamless Transitions</h3>
+                    <p>Whip, zoom, glitch, and morph. Drag-and-drop transitions that add insane energy.</p>
+                </div>
+            </div>
+            <div class="feature-card tilt-card fade-up delay-2">
+                <div class="spin-border"></div>
+                <div class="holo-glare"></div>
+                <div class="card-content">
+                    <div class="icon-wrap"><i data-lucide="speaker"></i></div>
+                    <h3>Sound Design</h3>
+                    <p>Whooshes, risers, hits, and ambient drones. 24-bit sounds that make visuals hit harder.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="section-header fade-up">
+            <h2 class="split-line">Elevate your <span class="gradient-text">Workflow</span></h2>
+            <p>Instant access. Lifetime updates. Zero subscriptions.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card tilt-card fade-up">
+                <div class="spin-border"></div>
+                <div class="pricing-card-inner">
+                    <div class="holo-glare"></div>
+                    <div class="card-top">
+                        <h3>Starter Pack</h3>
+                        <div class="price">$19<span>.99</span></div>
+                        <p>Perfect for beginners looking to improve their daily content.</p>
+                    </div>
+                    <ul>
+                        <li><i data-lucide="check" class="text-accent"></i> 50 LUTs</li>
+                        <li><i data-lucide="check" class="text-accent"></i> 20 Basic Transitions</li>
+                        <li class="disabled"><i data-lucide="x"></i> No SFX</li>
+                    </ul>
+                    <a href="#" class="btn-outline w-100 magnetic" data-strength="20">Get Starter</a>
+                </div>
+            </div>
+            
+            <div class="pricing-card tilt-card popular fade-up delay-1">
+                <div class="spin-border active-spin"></div>
+                <div class="glow-bg-orb"></div>
+                <div class="pricing-card-inner highlight-inner">
+                    <div class="holo-glare"></div>
+                    <div class="popular-badge">Editor's Choice</div>
+                    <div class="card-top">
+                        <h3 class="text-white">Fyrex Ultimate</h3>
+                        <div class="price text-white">$49<span>.99</span></div>
+                        <p class="text-white opacity-80">The complete arsenal for professional video editors.</p>
+                    </div>
+                    <ul>
+                        <li class="text-white"><i data-lucide="check" class="text-white"></i> All 150+ Cinematic LUTs</li>
+                        <li class="text-white"><i data-lucide="check" class="text-white"></i> 100+ Transitions & Overlays</li>
+                        <li class="text-white"><i data-lucide="check" class="text-white"></i> 200+ Premium SFX</li>
+                        <li class="text-white"><i data-lucide="check" class="text-white"></i> Project Files Included</li>
+                    </ul>
+                    <a href="#" class="btn-glow w-100 mt-2 magnetic" data-strength="30">
+                        <span class="btn-content">Get Ultimate Edition</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-glass fade-up">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i data-lucide="scissors" class="logo-icon text-accent"></i>
+                        <span>Fyrex Edits</span>
+                    </div>
+                    <p>Redefining post-production workflow.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-col">
+                        <h4>Explore</h4>
+                        <a href="#" class="magnetic" data-strength="10">The Pack</a>
+                        <a href="#" class="magnetic" data-strength="10">Pricing</a>
+                    </div>
+                    <div class="link-col">
+                        <h4>Legal</h4>
+                        <a href="#" class="magnetic" data-strength="10">Terms</a>
+                        <a href="#" class="magnetic" data-strength="10">Privacy</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Fyrex Edits. Crafted with perfection.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
